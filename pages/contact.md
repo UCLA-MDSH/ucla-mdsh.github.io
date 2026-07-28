@@ -30,11 +30,6 @@ Program Director \
 Student Affairs Officer \
 [celdridge@ph.ucla.edu](mailto:celdridge@ph.ucla.edu?subject=Question about MDSH Program)
 
-### Mia Giordano
-
-Project Coordinator \
-[mgiordano@ph.ucla.edu](mailto:mgiordano@ph.ucla.edu?subject=Question about MDSH Program)
-
 ### Aubrey Jensen
 
 Tech Support \
