@@ -20,10 +20,15 @@ permalink           : "/contact/"
 
 Want to get in touch with us? To ensure you receive timely support, we recommend reviewing our extensive [FAQ]({{ site.url }}{{ site.baseurl }}{% link pages/FAQ.md %}) first. Should your question remain unresolved, please do not hesitate to email our team at [mdsh@ucla.edu](mailto:mdsh@ucla.edu?subject=Question about MDSH Program) for further assistance.
 
-### Dr. Hua Zhou
+### Hua Zhou, Ph.D.
 
 Program Director \
 [huazhou@ucla.edu](mailto:huazhou@ucla.edu?subject=Question about MDSH Program)
+
+### Miranda Young, Ed.M.
+
+Program Manager \
+[mirandayoung1@ucla.edu](mailto:mirandayoung1@ucla.edu?subject=Question about MDSH Program)
 
 ### Chandler Eldridge
 
