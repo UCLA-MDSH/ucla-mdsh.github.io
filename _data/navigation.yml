@@ -12,6 +12,8 @@
     url: "/admission/finance"
   - title: "Information Session"
     url: "/admission/infosession"
+  - title: "Alumni Outcomes"
+    url: "/alumni-outcomes/"
     
 # - title: Upcoming Events
 #   url: "/events/"

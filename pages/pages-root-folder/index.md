@@ -32,6 +32,9 @@ Complete your degree in 20 months by attending in-person classes one weekend per
         </div>
 </div>
 
+## Where do MDSH graduates go?
+
+MDSH graduates work in health care and biotechnology and pursue doctoral research in fields including epidemiology and human genetics. [Explore alumni careers and PhD pathways]({{ '/alumni-outcomes/' | relative_url }}).
 
 ## Message from the Senior Associate Dean, Sudipto Banerjee, Ph.D.
 
