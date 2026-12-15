@@ -8,19 +8,19 @@ header:
     image_fullwidth: "dickson-court-birdview-1200-900.jpeg"
 ---
 
-Graduates of the UCLA Master of Data Science in Health program work in fields ranging from clinical research to software engineering. These examples span the Classes of 2025 and 2026.
+Graduates of the UCLA Master of Data Science in Health program work in fields ranging from clinical research to software engineering.
 
 ## Where do MDSH graduates work?
 
 - **Health care and public health** — Cedars-Sinai, UCLA Health, UCI Health, AltaMed Health Services, and the Public Health Institute
 - **Biotechnology and health technology** — Genentech, IQVIA, Natera, and Epic Systems
-- **Technology and finance** — Amazon, Google, Tencent, and Bank of China
+- **Technology and finance** — Amazon, Google, Tencent, Baidu, and Bank of China
 
 UCLA Fielding has also highlighted [Amgen’s hiring of MDSH graduates][amgen] and [internships and full-time positions at Edwards Lifesciences, Merck, and UCLA Health][positions].
 
 ## What do alumni study in PhD programs?
 
-MDSH alumni have pursued PhDs in human genetics at UCLA and epidemiology at the University of Southern California. Other doctoral destinations include the University of Georgia, the University of Hawaiʻi at Mānoa, the University of Oxford, and Washington University in St. Louis.
+MDSH alumni have pursued PhDs in human genetics at UCLA, epidemiology at the University of Southern California, and computer science at the University of Georgia. Other doctoral destinations include the University of Hawaiʻi at Mānoa, the University of Oxford, and Washington University in St. Louis.
 
 ## Explore outcomes across all graduating classes
 
