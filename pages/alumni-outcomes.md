@@ -2,27 +2,33 @@
 layout: page
 title: "Alumni Outcomes"
 meta_title: "Alumni Outcomes | UCLA Master of Data Science in Health"
-meta_description: "Explore where UCLA MDSH graduates work and pursue doctoral study, and browse employers and universities in the interactive alumni report."
+meta_description: "Explore employers and PhD pathways across all UCLA MDSH graduating classes and search the interactive alumni report."
 permalink: /alumni-outcomes/
 header:
     image_fullwidth: "dickson-court-birdview-1200-900.jpeg"
 ---
 
+Graduates of the UCLA Master of Data Science in Health program work in fields ranging from clinical research to software engineering. These examples span the Classes of 2025 and 2026.
+
 ## Where do MDSH graduates work?
 
-Amgen has hired UCLA Master of Data Science in Health graduates. Members of the Class of 2025 secured internships and full-time positions at organizations including Edwards Lifesciences, Merck, and UCLA Health. [Read about the first graduating class][class-2025] and [Amgen’s work with MDSH][class-2026].
+- **Health care and public health** — Cedars-Sinai, UCLA Health, UCI Health, AltaMed Health Services, and the Public Health Institute
+- **Biotechnology and health technology** — Genentech, IQVIA, Natera, and Epic Systems
+- **Technology and finance** — Amazon, Google, Tencent, and Bank of China
+
+UCLA Fielding has also highlighted [Amgen’s hiring of MDSH graduates][amgen] and [internships and full-time positions at Edwards Lifesciences, Merck, and UCLA Health][positions].
 
 ## What do alumni study in PhD programs?
 
-Graduates have gone on to study epidemiology at the University of Southern California and human genetics at UCLA. Other doctoral destinations for the Class of 2025 include the University of Georgia and the University of Hawaiʻi at Mānoa.
+MDSH alumni have pursued PhDs in human genetics at UCLA and epidemiology at the University of Southern California. Other doctoral destinations include the University of Georgia, the University of Hawaiʻi at Mānoa, the University of Oxford, and Washington University in St. Louis.
 
-## Explore the alumni report
+## Explore outcomes across all graduating classes
 
-Search for employers and universities and see where alumni live. The report brings together the latest updates on file across graduating classes. Its further-study section includes planned, ongoing, and completed education.
+The interactive report includes every graduate in the MDSH alumni directory. Search employers and universities, explore where alumni live, and see how many graduates have a career update on file. The report uses the latest available update for each graduate. Further study includes planned, ongoing, and completed education.
 
-<a class="button radius info" href="https://mdsh-alumni-admin.featherykey129.chatgpt.site/reports">Explore the interactive alumni report</a>
+<a class="button radius info" href="https://mdsh-alumni.d75pr80ec2z96.us-west-2.cs.amazonlightsail.com/reports">Explore the interactive alumni report</a>
 
 Have questions about preparing for a career or a PhD? [Meet the MDSH team at an information session]({{ '/admission/infosession/' | relative_url }}).
 
-[class-2025]: https://ph.ucla.edu/news-events/news/ucla-fielding-school-public-health-recognizes-first-class-graduates-master-data
-[class-2026]: https://ph.ucla.edu/news-events/news/ucla-fielding-school-public-health-recognizes-2026-master-data-science-program
+[positions]: https://ph.ucla.edu/news-events/news/ucla-fielding-school-public-health-recognizes-first-class-graduates-master-data
+[amgen]: https://ph.ucla.edu/news-events/news/ucla-fielding-school-public-health-recognizes-2026-master-data-science-program
