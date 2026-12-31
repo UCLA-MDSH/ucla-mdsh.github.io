@@ -27,7 +27,7 @@ MDSH alumni have pursued PhDs in human genetics at UCLA, epidemiology at the Uni
 
 The interactive report includes every graduate in the MDSH alumni directory. Search employers and universities, explore where alumni live, and see how many graduates have a career update on file. The report uses the latest available update for each graduate. Further study includes planned, ongoing, and completed education.
 
-<a class="button radius info" href="https://mdsh-alumni.d75pr80ec2z96.us-west-2.cs.amazonlightsail.com/reports">Explore the interactive alumni report</a>
+<a class="button radius info" href="https://mdsh-alumni.d75pr80ec2z96.us-west-2.cs.amazonlightsail.com/reports" target="_blank" rel="noopener" aria-label="Explore the interactive alumni report (opens in a new tab)">Explore the interactive alumni report</a>
 
 Have questions about preparing for a career or a PhD? [Meet the MDSH team at an information session]({{ '/admission/infosession/' | relative_url }}).
 
