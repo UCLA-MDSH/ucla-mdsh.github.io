@@ -1,0 +1,161 @@
+# Keep IDs stable. Each one is a public link under /FAQ/#.
+# Answers use Markdown. The icon is a 24 x 24 SVG path.
+- id: about-the-program
+  title: About the Program
+  icon: M2 9l10-5 10 5-10 5z M6 11v6q6 4 12 0v-6 M22 9v7
+  questions:
+    - id: academic-background
+      question: Do I need a computer science or data science background?
+      answer: |
+        No. Strong applicants have a background in science, technology, engineering or mathematics (STEM). This includes the biological and health sciences.
+    - id: degree-format
+      question: Will my diploma or transcript say “hybrid” or “part-time”?
+      answer: |
+        No. Your diploma and transcript do not label the program as hybrid or part-time. Your transcript does show the courses you took each quarter.
+
+        Domestic students may study part-time. Students in F-1 status need to meet [full-time enrollment requirements](#f1-enrollment).
+
+- id: application-and-admissions
+  title: Application & Admission
+  icon: M14 3H5v18h14V8z M14 3v5h5 M8 12h8 M8 16h6
+  questions:
+    - id: application-fee
+      question: How much is the application fee?
+      answer: |
+        The fee is **$135** for U.S. citizens and permanent residents and **$155** for other applicants. Check the [MDSH application instructions and fees](/admission/requirement/) for updates.
+    - id: multiple-applications
+      question: Can I apply to more than one UCLA graduate program?
+      answer: |
+        No. If you already applied to another UCLA graduate program, email [mdsh@ucla.edu](mailto:mdsh@ucla.edu) about transferring your application to MDSH. Please do not submit a second application. See [MDSH application instructions](/apply/).
+    - id: admission-rate
+      question: What is the MDSH admission rate?
+      answer: |
+        UCLA publishes the admission rate and the number of applicants and admitted students in the [MDSH program statistics](https://grad.ucla.edu/requirements/?app=statistics&major=00J7).
+    - id: admission-decisions
+      question: When will I receive an admission decision?
+      answer: |
+        MDSH reviews applications on a rolling basis. Expect a decision about **four to six weeks after the applicable deadline**. Missing transcripts, test scores or recommendations can delay review. See the [admissions timeline](/admission/requirement/#admissions-timeline).
+    - id: application-feedback
+      question: Can I get feedback if I was not admitted?
+      answer: |
+        No. The volume of applications prevents the admissions team from providing individual feedback or suggestions. You are welcome to apply again.
+
+- id: finance
+  title: Tuition & Financial Aid
+  icon: M2 5h20v14H2z M2 10h20 M6 15h4
+  questions:
+    - id: employee-discount
+      question: Do UCLA employees get a tuition discount?
+      answer: |
+        No. MDSH is a self-supporting professional degree program, so the UCLA employee tuition discount does not apply. See [tuition, fees and financial aid](/admission/finance/) for funding options.
+
+- id: international-students-visas-and-admissions
+  title: International Students
+  icon: M3 12a9 9 0 1 0 18 0 9 9 0 1 0 -18 0 M3 12h18 M12 3q-8 9 0 18 8-9 0-18
+  questions:
+    - id: international-requirements
+      question: What are the admission requirements for international applicants?
+      answer: |
+        The [MDSH admission requirements](/admission/requirement/) apply to all applicants. International applicants may also need to show [English proficiency](#english-proficiency) and provide [academic records specific to their country](#international-records).
+    - id: international-records
+      question: Which academic records do I need from a university outside the U.S.?
+      answer: |
+        Check [UCLA’s academic records requirements by country](https://grad.ucla.edu/admissions/required-academic-records/). You can upload unofficial copies with your application.
+
+        For a degree from a university in **China**, submit your transcript, graduation certificate (diploma) and degree certificate in Chinese with official English translations.
+
+        After admission, have your registrar send official records directly to [admissions@ph.ucla.edu](mailto:admissions@ph.ucla.edu) or use Parchment. See [official transcript delivery](#official-transcripts).
+    - id: f1-enrollment
+      question: What counts as full-time enrollment for an F-1 student visa?
+      answer: |
+        For F-1 reporting, MDSH considers **8 units (two MDSH courses)** full time in each fall, winter and spring quarter. Check the [UCLA Dashew Center’s F-1 enrollment rules](https://internationalcenter.ucla.edu/f-1-students/currently-enrolled) for in-person attendance requirements and limits on online courses.
+    - id: opt
+      question: Can MDSH students apply for OPT and the STEM OPT extension?
+      answer: |
+        Yes. Eligible F-1 students may apply for Optional Practical Training (OPT). [MDSH is a STEM-designated degree](https://ph.ucla.edu/admissions/admissions-faqs), so graduates who meet the additional requirements may also apply for the [STEM OPT extension](https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-extension-for-stem-students-stem-opt).
+    - id: cscse
+      question: Can the Chinese Service Center for Scholarly Exchange (CSCSE) verify my degree?
+      answer: |
+        MDSH alumni have successfully verified their degrees through CSCSE. Maintain full-time student status during your studies. Extended travel outside the U.S. during academic quarters can complicate verification. Check with CSCSE about your circumstances.
+
+- id: english-proficiency
+  title: English Proficiency
+  icon: M3 4h18v13H9l-6 4z M7 9h10 M7 13h6
+  questions:
+    - id: english-exemption
+      question: Am I exempt from TOEFL or IELTS if my university taught in English?
+      answer: |
+        It depends on your institution. UCLA grants an exemption for a bachelor’s or higher degree from an accredited U.S. university or a university abroad listed in the [World Higher Education Database (WHED)](https://whed.net/home.php) with English as its **sole language of instruction**.
+
+        Courses taught in English alone do not establish eligibility. Check [UCLA’s English requirements](https://grad.ucla.edu/admissions/english-requirements/), especially if you attended a satellite campus.
+    - id: english-scores
+      question: What TOEFL or IELTS scores do I need? Are there TOEFL section minimums?
+      answer: |
+        If you need to submit test scores, meet one of [UCLA’s overall minimums](https://grad.ucla.edu/admissions/english-requirements/).
+
+        - **TOEFL iBT** — 4.5 for tests taken on or after January 21, 2026, or 87 for earlier tests.
+        - **IELTS Academic** — an overall band score of 7.0.
+
+        MDSH does not enforce separate TOEFL section minimums. Your scores must be valid when you apply.
+    - id: toefl-home
+      question: Does UCLA accept the TOEFL iBT Home Edition?
+      answer: |
+        Yes. UCLA accepts the TOEFL iBT Home Edition. See [UCLA’s accepted tests and score requirements](https://grad.ucla.edu/admissions/english-requirements/).
+    - id: ielts-ukvi
+      question: Does UCLA accept IELTS for UKVI?
+      answer: |
+        Yes. Use the Academic version of IELTS for UKVI.
+    - id: send-scores
+      question: How do I send TOEFL or IELTS scores and check their status?
+      answer: |
+        You can apply before your official scores arrive. UCLA must receive them before it can admit you.
+
+        - **TOEFL** — Ask ETS to send scores electronically to UCLA using institution code **4837** and department code **99**.
+        - **IELTS Academic** — Request electronic delivery to your major department and UCLA’s Division of Graduate Education.
+
+        Check your application status after submitting. If the score is still unverified **four weeks after you requested electronic delivery**, email a copy of your score report to [mdsh@ucla.edu](mailto:mdsh@ucla.edu). The team can use it to locate the official report and match it to your application.
+
+- id: academics-and-student-life
+  title: Academics & Curriculum
+  icon: M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14
+  questions:
+    - id: concurrent-degrees
+      question: Can I enroll in MDSH and another UCLA degree program at the same time?
+      answer: |
+        No. MDSH does not currently allow simultaneous enrollment in another UCLA degree program.
+    - id: outside-courses
+      question: Can I take UCLA courses outside MDSH?
+      answer: |
+        Yes. You pay additional tuition for courses outside MDSH, and those courses do not count toward the 48 units required for the degree.
+    - id: course-waiver
+      question: Can I waive a course if I already have an MPH?
+      answer: |
+        Yes, if you earned a degree from a [CEPH-accredited school or program in public health](https://ceph.org/about/org-info/who-we-accredit/accredited/). You can waive Public Health C201 and take another approved MDSH elective to complete the required 48 units.
+    - id: grading
+      question: Can I take MDSH courses for Satisfactory/Unsatisfactory (S/U) grades?
+      answer: |
+        Only courses with a **letter grade of C or better** count toward the degree. MDSH courses default to letter grading. If you change a course to S/U grading, it will no longer count toward your degree.
+    - id: computer-requirements
+      question: What computer specifications do I need?
+      answer: |
+        For MDSH coursework, use a computer with at least **32 GB of RAM** and **1 TB of storage**.
+
+- id: after-admission
+  title: After Admission & Student Life
+  icon: M2 11l10-8 10 8 M5 9v12h5v-7h4v7h5V9
+  questions:
+    - id: official-transcripts
+      question: Where do I send official transcripts after admission?
+      answer: |
+        Ask your registrar to send official transcripts showing your degree and the date it was awarded to [admissions@ph.ucla.edu](mailto:admissions@ph.ucla.edu). Your institution can also mail them to the following address.
+
+        UCLA Fielding School of Public Health<br>
+        c/o Michelle Garcia<br>
+        650 Charles E. Young Drive S., Room 16-068<br>
+        Los Angeles, CA 90095
+
+        See [instructions for admitted students](/students/admittedstudents/#official-transcripts).
+    - id: housing
+      question: Can MDSH students live in UCLA housing?
+      answer: |
+        Yes. There may be a waiting list. Visit [UCLA Housing](https://housing.ucla.edu/) for availability and application information.
