@@ -49,6 +49,47 @@ body.video cite { color: #fff; }
     -webkit-box-shadow: 0 2px 2px 0 rgba(0,0,0,.2);
     box-shadow: 0 2px 3px 0 rgba(0,0,0,.2);
 
+    // Keep link dimensions in sync with the menu when the viewport changes.
+    .top-bar a {
+        transition-property: color, background-color;
+    }
+
+    .top-bar-section li.active > a,
+    .top-bar-section li:hover > a {
+        background: $topbar-link-bg-active;
+        color: $white;
+    }
+
+    // Foundation gives the mobile title and generated parent links a grid visibility class.
+    @media not all and (min-width: $topbar-breakpoint) {
+        .top-bar .hide-for-large-up {
+            display: block !important;
+        }
+
+        .top-bar-section li {
+            background: $topbar-bg;
+        }
+
+        .top-bar-section .has-dropdown > a:after {
+            border-left-color: currentColor;
+        }
+    }
+
+    // Leave room for all ten links on smaller laptops.
+    @media #{$topbar-media-query} and (max-width: 85em) {
+        .top-bar-section > ul > li > a {
+            padding: 0 rem-calc(9);
+        }
+
+        .top-bar-section > ul > li.has-dropdown > a {
+            padding-right: rem-calc(27) !important;
+
+            &:after {
+                margin-right: rem-calc(9);
+            }
+        }
+    }
+
     [class^='icon-']:before, [class*=' icon-']:before {
         margin-right: rem-calc(8);
     }
