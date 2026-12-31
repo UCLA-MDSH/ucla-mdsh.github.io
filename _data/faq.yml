@@ -62,7 +62,7 @@
     - id: f1-enrollment
       question: What counts as full-time enrollment for an F-1 student visa?
       answer: |
-        Graduate students taking at least 8 credit hours, equivalent of 2 MDSH courses, in Fall, Winter, and Spring quarters are considered full-time for F1 visa reporting purposes.
+        Graduate students taking at least 8 credit hours, equivalent of 2 MDSH courses, in Fall, Winter, and Spring quarters are considered full-time for F1 visa reporting purposes. Please check the [UCLA Dashew Center’s enrollment guidance](https://internationalcenter.ucla.edu/f-1-students/currently-enrolled) for limits on online courses.
     - id: opt
       question: Can MDSH students apply for OPT and the STEM OPT extension?
       answer: |
