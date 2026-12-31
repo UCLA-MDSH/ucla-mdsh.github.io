@@ -14,7 +14,7 @@ Graduates of the UCLA Master of Data Science in Health program work in fields ra
 
 - **Health care and public health** — Cedars-Sinai, UCLA Health, UCI Health, AltaMed Health Services, and the Public Health Institute
 - **Biotechnology and health technology** — Genentech, IQVIA, Natera, and Epic Systems
-- **Technology and finance** — Amazon, Google, Tencent, Baidu, and Bank of China
+- **Technology and finance** — Amazon, Google, Tesla, Tencent, Baidu, and Bank of China
 
 UCLA Fielding has also highlighted [Amgen’s hiring of MDSH graduates][amgen] and [internships and full-time positions at Edwards Lifesciences, Merck, and UCLA Health][positions].
 
