@@ -5,6 +5,7 @@ meta_title: "Alumni Outcomes | UCLA Master of Data Science in Health"
 meta_description: "Explore employers and PhD pathways across all UCLA MDSH graduating classes and search the interactive alumni report."
 permalink: /alumni-outcomes/
 header:
+    title: "Training Next-Generation Health Data Scientists"
     image_fullwidth: "dickson-court-birdview-1200-900.jpeg"
 ---
 
