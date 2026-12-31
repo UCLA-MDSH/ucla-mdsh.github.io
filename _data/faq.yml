@@ -87,7 +87,7 @@
     - id: toefl-sections
       question: Can I still apply if I meet the overall TOEFL minimum but one section score is lower?
       answer: |
-        Yes, you are still eligible. The individual section score minimums found here are meant to give you an idea of what a typical strong candidate achieves in each section, however, these are not enforced requirements.
+        Yes, you are still eligible. The individual section score minimums are meant to give you an idea of what a typical strong candidate achieves in each section, however, these are not enforced requirements.
     - id: toefl-home
       question: Does UCLA accept the TOEFL iBT Home Edition?
       answer: |
