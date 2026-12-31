@@ -42,6 +42,10 @@ permalink: "/FAQ/"
     </div>
   </div>
 
+  {% comment %}Keep same-site links relative before targeting external HTTP(S) links in the rendered answers.{% endcomment %}
+  {% assign site_link = site.url | prepend: '<a href="' | append: '/' %}
+  {% assign new_tab_link = '<a target="_blank" rel="noopener" aria-describedby="faq-new-tab" href="http' %}
+  <span id="faq-new-tab" hidden>Opens in a new tab</span>
   <div id="faq-results">
     {% for topic in site.data.faq %}
       <section class="faq-topic" aria-labelledby="{{ topic.id }}">
@@ -50,7 +54,7 @@ permalink: "/FAQ/"
           <details id="{{ item.id }}">
             <summary>{{ item.question | escape }}</summary>
             <div class="faq-answer">
-              <div class="faq-copy">{{ item.answer | markdownify }}</div>
+              <div class="faq-copy">{{ item.answer | markdownify | replace: site_link, '<a href="/' | replace: '<a href="http', new_tab_link }}</div>
               <a class="faq-link" href="#{{ item.id }}">
                 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 15 6-6 M8 11l-3 3a4 4 0 0 0 6 6l3-3 M16 13l3-3a4 4 0 0 0-6-6l-3 3"/></svg>
                 Link to this answer
